@@ -1,7 +1,7 @@
 # Integración
 
-{% hint style="warning" %}
-**Estado: Pendiente** · Entregable **E04** (hito 018, 19 nov 2026 \*) · Sistema integrado (hito 020, 22 nov 2026 \*)
+{% hint style="success" %}
+**Estado: Terminado** · **E04** API en producción · Sistema integrado en Railway (v0.2.2) · Responsable: Alejandro Guzmán
 {% endhint %}
 
 ## Arquitectura de alto nivel
@@ -35,3 +35,9 @@ flowchart LR
 
 * [ ] Prueba de extremo a extremo exitosa ejecutada por QA
 * [ ] Levantamiento con Docker siguiendo solo el README
+
+## Estado al cierre (28/11/2026)
+
+* API (FastAPI + ONNX Runtime) y frontend (Vue 3) en producción: [https://colorrectalai-production.up.railway.app](https://colorrectalai-production.up.railway.app).
+* CP-05, CP-06, CP-10, CP-12 y CP-13 aprobadas; p95 0,87 s; disponibilidad 100 %; no se guardan imágenes.
+* Abierto: DEF-16, p95 de 3,07 s con 5 usuarios simultáneos (tolerancia 3 s).

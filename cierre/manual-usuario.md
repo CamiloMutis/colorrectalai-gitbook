@@ -1,7 +1,7 @@
 # Manual de usuario
 
 {% hint style="warning" %}
-**Estado: Pendiente** · ID: **C-28** · Fecha: por definir · Responsable: Juan Stevan Loza
+**Estado: Pendiente** · ID: **C-28** · Fecha límite: **11 dic 2026** · Responsable: Juan Stevan Loza
 {% endhint %}
 
 ## Contenido previsto

@@ -1,7 +1,7 @@
 # Plan de pruebas
 
-{% hint style="warning" %}
-**Estado: Pendiente** · ID: **C-22** · Fecha límite: **domingo 29 nov 2026, 23:59** · Responsable: Camilo Mutis
+{% hint style="success" %}
+**Estado: Terminado** · ID: **C-22** · Versión **v2.2 (26 nov 2026)** · Responsable: Camilo Mutis
 {% endhint %}
 
 **Qué pide la actividad:** adjuntar el Plan de Pruebas en la plantilla PMBOK 6.ª ed. de Moodle (resumen ejecutivo, alcance, funcionalidades a probar, pruebas de regresión, criterios de aceptación y rechazo, criterios de suspensión y reanudación, ambientes de prueba, recursos y entrenamiento, matriz de responsabilidades, cronograma y riesgos).
@@ -13,12 +13,12 @@
 | Del sistema | CP-02, CP-04, CP-07 | Rendimiento | CP-10 |
 | De integración | CP-05 | Seguridad | CP-06, CP-13 |
 | De aceptación | CP-01, CP-08, CP-09 | Usabilidad | CP-15 |
-| De regresión | *Por definir* | Carga | CP-11 |
-| | | Estrés | *Por definir* |
+| De regresión | RG-01 a RG-06 | Carga | CP-11 |
+| | | Estrés | ES-01 a ES-03 |
 | | | Compatibilidad | CP-14 |
 
 {% hint style="info" %}
-Faltan casos para **regresión** y **estrés**. CP-03, CP-12 y CP-16 (análisis, fiabilidad y reproducibilidad) se mantienen como pruebas adicionales.
+El Plan v2.2 agregó los casos de **regresión** (RG-01 a RG-06), **estrés** (ES-01 a ES-03) y complementarios (CF-01 a CF-06). CP-03, CP-12 y CP-16 (análisis, fiabilidad y reproducibilidad) se mantienen como pruebas adicionales.
 {% endhint %}
 
 ## Casos de prueba de la ERS
@@ -48,10 +48,12 @@ Casos de prueba **CP-01 a CP-16** definidos en la ERS (sección 3.3). El Tester 
 
 | Estado | Cantidad | % |
 | --- | --- | --- |
-| No ejecutada | 16 | 100 % |
-| Aprobada | 0 | 0 % |
-| Fallida | 0 | 0 % |
-| Bloqueada | 0 | 0 % |
+| Aprobada | 9 | 56 % |
+| Fallida | 4 | 25 % |
+| Bloqueada | 2 | 13 % |
+| No ejecutada | 1 | 6 % |
+
+Resultado de CP-01 a CP-16 en el ciclo 3 (26/11/2026). Con los casos complementarios (CF, RG, ES y humo) son 23 de 32 casos exitosos.
 
 {% hint style="info" %}
 **Indicadores:** % de pruebas aprobadas (meta: 100 % de los Must) y cobertura de requisitos (requisitos con al menos una prueba aprobada).

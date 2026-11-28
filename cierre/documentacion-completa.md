@@ -1,7 +1,7 @@
 # Documentación completa del proyecto
 
-{% hint style="warning" %}
-**Estado: Pendiente** · ID: **C-27** · Fecha límite: **domingo 29 nov 2026, 23:59** · Responsable: Juan Fernando Sánchez · Requiere Turnitin
+{% hint style="success" %}
+**Estado: Terminado** · ID: **C-27** · Versión v1.0 (29 nov 2026) · Responsables: Juan Fernando Sánchez y Camilo Mutis
 {% endhint %}
 
 **Qué pide la actividad:** documentar el proyecto con la plantilla ejemplo adjunta en Moodle (ajustada al proyecto), basada en la **Norma Técnica CCII-N2016-02** del Consejo General de Colegios Profesionales de Ingeniería Informática para la documentación de proyectos de Ingeniería Informática.
@@ -12,4 +12,4 @@ La plantilla trae el índice completo de los documentos que debe incluir el proy
 
 Este GitBook reúne la mayor parte del contenido que la documentación completa necesita. Al terminar C-27, el documento final se enlazará aquí.
 
-**Documento:** *pendiente*
+**Documento:** *Documentación Completa del Proyecto ColorrectalAI v1.0* (CCII-N2016-02: memoria, anexos, especificaciones del sistema y presupuesto), en el OneDrive del equipo (05 - Cierre).

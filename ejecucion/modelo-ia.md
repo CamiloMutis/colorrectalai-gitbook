@@ -1,7 +1,7 @@
 # Modelo IA
 
 {% hint style="warning" %}
-**Estado: Pendiente** · Entregables **E02** (hito 016, 8 nov 2026 \*) y **E03** (hito 017, 15 nov 2026 \*)
+**Estado: Entregado con observación** · **E02** pipeline (DEF-07) y **E03** modelo (entregado) · Responsable: Alejandro Guzmán
 {% endhint %}
 
 ## Pipeline de inteligencia artificial
@@ -45,3 +45,12 @@ Se aprueban **antes** del primer entrenamiento evaluado (RNF-021.1). Metas del [
 ## Resultados del entrenamiento
 
 *Se publicarán cuando el modelo esté entrenado.*
+
+## Estado al cierre (28/11/2026)
+
+| Modelo | Release | Resultado |
+| --- | --- | --- |
+| Baseline YOLO26n de detección | v0.1.0 | Prueba C6 (520 imágenes): mAP@0.5 0,728 · sensibilidad 0,838 · especificidad 0,788 · F1 0,883 · ROC-AUC 0,901 · ECE 0,256 |
+| YOLO de segmentación `seg-0.1` (desplegado) | v0.2.0 | SHA-256 verificado en `/api/v1/salud`; p95 0,87 s. Faltan Dice, IoU y ECE (DEF-08) |
+
+Pendientes para v1.0.0: métricas de `seg-0.1` (DEF-08), motivo de cada imagen descartada (DEF-07), cuaderno de `seg-0.1` en el repositorio y reproducción por otro integrante (DEF-12).

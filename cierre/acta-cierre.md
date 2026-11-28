@@ -1,7 +1,7 @@
 # Acta de cierre del proyecto
 
-{% hint style="warning" %}
-**Estado: Pendiente** · ID: **C-26** · Fecha límite: **domingo 29 nov 2026, 23:59** · Responsable: System Force · Requiere Turnitin
+{% hint style="success" %}
+**Estado: Terminado** · ID: **C-26** · Versión v1.0 (29 nov 2026) · Responsable: System Force
 {% endhint %}
 
 **Qué pide la actividad:** diligenciar la plantilla de Acta de Cierre adjunta en Moodle.
@@ -20,3 +20,7 @@ El PMI define el proceso *Cerrar el Proyecto o Fase* como la finalización de to
 
 * [Asana — Cierre de proyectos](https://asana.com/es/resources/project-closure)
 * [PMI — Importance of the closing process group](https://www.pmi.org/learning/library/importance-of-closing-process-group-9949)
+
+## Estado al cierre (28/11/2026)
+
+El acta registra los beneficios, el estado de E01–E09 y C-01–C-30, los pendientes con responsable, la encuesta de satisfacción (la llena el cliente), las lecciones aprendidas y las firmas del patrocinador, el cliente y el Director de Proyecto.

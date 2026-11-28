@@ -33,7 +33,7 @@ Frecuencia: al cerrar cada ciclo de entrenamiento.
 
 | Métrica | Frecuencia | Meta | Tolerancia | Nota |
 | --- | --- | --- | --- | --- |
-| Latencia por imagen (s) | Cada prueba de integración | ≤ 2 | 3 | La ERS fija p95 ≤ 5 s; umbral pendiente de unificar (SC-01) |
+| Latencia por imagen (s) | Cada prueba de integración | ≤ 2 | 3 | SC-01 cerrada (26/11/2026): se evalúa con meta ≤ 2 s y tolerancia de 3 s; el límite de la ERS (p95 ≤ 5 s) sigue siendo el máximo |
 | Tasa de errores del sistema | Cada prueba de integración | ≤ 2 % | 5 % | |
 | Usabilidad (SUS) | Evaluación con usuarios | ≥ 68 | 60 | Desde 60 se acepta con plan de mejora |
 | Casos de prueba críticos aprobados | Al terminar cada componente | 100 % | 100 % | Sin tolerancia |
@@ -41,7 +41,7 @@ Frecuencia: al cerrar cada ciclo de entrenamiento.
 | Pantallas de resultado con aviso experimental | Cada versión de la interfaz | 100 % | 100 % | Sin tolerancia |
 
 {% hint style="warning" %}
-**Solicitud de cambio SC-01:** unificar el umbral de latencia, que difiere entre la ERS (p95 ≤ 5 s) y el Plan de Gestión de la Calidad (≤ 2 s).
+**Solicitud de cambio SC-01 (cerrada el 26/11/2026):** con los umbrales aprobados por el Propietario del Proyecto, la latencia se evalúa con la meta del Plan de Calidad (≤ 2 s, tolerancia 3 s). El resultado medido es p95 0,87 s.
 {% endhint %}
 
 ## Indicadores de evaluación

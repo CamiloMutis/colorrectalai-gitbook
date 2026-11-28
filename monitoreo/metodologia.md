@@ -1,7 +1,7 @@
 # Metodología de monitoreo y control (TSP)
 
-{% hint style="warning" %}
-**Estado: En curso** · ID: **C-24** · Versión: v1.0 (24/10/2026) · Responsable: Camilo Mutis
+{% hint style="success" %}
+**Estado: Terminado** · ID: **C-24** · Versión: v1.0 (24/10/2026), libro TSP actualizado el 28/11/2026 · Responsable: Camilo Mutis
 {% endhint %}
 
 {% hint style="info" %}

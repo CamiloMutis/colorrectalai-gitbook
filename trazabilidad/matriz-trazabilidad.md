@@ -50,11 +50,13 @@ Estados: **especificado → en desarrollo → implementado → verificado → ac
 
 | Estado | Cantidad |
 | --- | --- |
-| Especificado | 27 |
-| En desarrollo | 0 |
-| Implementado | 0 |
-| Verificado | 0 |
+| Especificado | 0 |
+| En desarrollo | 3 |
+| Implementado | 12 |
+| Verificado | 12 (8 de 18 Must) |
 | Aceptado | 0 |
+
+Estado según el ciclo 3 de QA (26/11/2026).
 
 {% hint style="info" %}
 **Meta:** 100 % de los requisitos Must aceptados al cierre del proyecto.

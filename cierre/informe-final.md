@@ -1,7 +1,7 @@
 # Informe final del proyecto
 
 {% hint style="warning" %}
-**Estado: Pendiente** · ID: **C-29** · Fecha: por definir · Responsable: Edwin Cabezas
+**Estado: Pendiente** · ID: **C-29** · Fecha límite: **11 dic 2026** · Responsable: Edwin Cabezas
 {% endhint %}
 
 ## Contenido previsto

@@ -1,7 +1,7 @@
 # Repositorio GitHub y GitDiagram
 
-{% hint style="warning" %}
-**Estado: Pendiente** · Fecha límite: **domingo 15 nov 2026, 23:59** · Responsable C-19: Juan Fernando Sánchez · GitDiagram: por asignar
+{% hint style="success" %}
+**Estado: Terminado** · C-19 entregado el 15 nov 2026 · Responsable C-19: Juan Stevan Loza · GitDiagram: Camilo Mutis
 {% endhint %}
 
 ## C-19 — Herramienta GitHub pública actualizada
@@ -21,7 +21,7 @@ Ejemplos de referencia dados por el docente:
 * [ ] Configuración del entorno y versiones de dependencias
 * [ ] Enlace a este GitBook
 
-**Enlace:** *pendiente*
+**Enlace:** [https://github.com/colorrectalai/ColorrectalAI-proyect](https://github.com/colorrectalai/ColorrectalAI-proyect)
 
 ## GitDiagram
 
@@ -37,4 +37,4 @@ Depende de C-19: el repositorio debe ser público y tener código para que el di
 * [ ] Captura del diagrama
 * [ ] Análisis: qué componentes identifica, cómo se relacionan y si coincide con la arquitectura documentada (C-15, C-16)
 
-**Enlace:** *pendiente*
+**Enlace:** [gitdiagram.com/colorrectalai/ColorrectalAI-proyect](https://gitdiagram.com/colorrectalai/ColorrectalAI-proyect)

@@ -16,9 +16,13 @@ El equipo **System Force** designó a **Edwin Cabezas Cuero** como Líder de Pro
 | --- | --- | --- |
 | Edwin Cabezas Cuero | Líder de Proyecto TI | Dirigir la planificación, arquitectura y ejecución; asignar tareas, controlar el cronograma, supervisar la configuración técnica y la documentación. |
 | Alejandro Guzmán Posada | Desarrollador | Garantizar que el sistema funcione correctamente, sea seguro y cumpla los requisitos, corrigiendo los errores que se presenten. |
-| Juan Fernando Sánchez Hoyos | Desarrollador | Garantizar que el sistema funcione correctamente, sea seguro y cumpla los requisitos, corrigiendo los errores que se presenten. |
+| Juan Fernando Sánchez Hoyos | Planeador | Cronograma, línea base, valor ganado y seguimiento TSP. No desarrolla código. |
 | Juan Stevan Loza Gutiérrez | Diseñador | Diseñar y estructurar los módulos e interfaces, garantizando consistencia visual, escalabilidad y flujos de usuario intuitivos. |
-| Camilo Steban Mutis Arango | Tester (QA) | Verificar que el software cumpla los estándares de calidad antes de llegar al usuario. Encargado del GitBook. |
+| Camilo Steban Mutis Arango | Líder de desarrollo y Tester (QA) | Verificar que el software cumpla los estándares de calidad antes de llegar al usuario. Encargado del GitBook. |
+
+{% hint style="info" %}
+La tabla muestra los roles con que el equipo trabajó (ajustados en la solicitud de cambio SC-05). El acta firmada del 8 sep 2026 asignaba a Juan Fernando el rol de desarrollador.
+{% endhint %}
 
 **Propietario del Proyecto (PP):** Ing. Jair Enrique Castro Sanclemente, docente del curso.
 

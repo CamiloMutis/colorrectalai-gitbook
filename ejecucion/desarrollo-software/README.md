@@ -24,7 +24,7 @@ Los documentos están en la carpeta *03 - Ejecución / Diseño* del drive del eq
 | Página | Contenido | Estado |
 | --- | --- | --- |
 | [Mockups de la interfaz](mockups.md) | Prototipos de las pantallas (E05) | Terminado |
-| [GitHub y GitDiagram](github.md) | Repositorio público (C-19) y diagrama de arquitectura | Pendiente, 15 nov 2026 |
+| [GitHub y GitDiagram](github.md) | Repositorio público (C-19) y diagrama de arquitectura | Terminado |
 
 ## Componentes del producto
 

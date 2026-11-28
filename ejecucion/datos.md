@@ -1,7 +1,7 @@
 # Datos
 
 {% hint style="warning" %}
-**Estado: Pendiente** · Entregable **E01** · Hito 012 · Fecha prevista: **1 nov 2026 (\*)**
+**Estado: Entregado con observación** · Entregable **E01** · Hito 012 · Falta la ficha del dataset (CP-01) y los totales por partición (CP-03) · Responsable: Alejandro Guzmán
 {% endhint %}
 
 ## Dataset seleccionado
@@ -29,3 +29,8 @@
 ## Ficha del dataset
 
 *Se publicará cuando esté terminada.*
+
+## Estado al cierre (28/11/2026)
+
+* Dataset en uso: PolypGen (CC BY 4.0), partición por centro: entrenamiento C1–C4, validación C5, prueba C6 (520 imágenes).
+* Pendiente para v1.0.0: ficha del dataset y totales de entrenamiento y validación (Alejandro Guzmán).

@@ -42,25 +42,25 @@ Entregable 2.1 del Plan de Gestión del Cronograma. Actividades **C-01 a C-30** 
 | C-16 | Arquitectura de SW | Diseño | Juan Fernando Sánchez | Terminado |
 | C-17 | Justificación de la arquitectura de software | Diseño | Edwin Cabezas | Terminado |
 | C-18 | Diseño de base de datos | Diseño | Edwin Cabezas | Terminado |
-| C-19 | Herramienta GitHub pública actualizada | Construcción | Juan Fernando Sánchez | Pendiente |
-| C-20 | Enlace público de GitBook | Documentación | Camilo Mutis | En curso |
-| C-21 | Matriz de pruebas unitarias | Pruebas unitarias | Camilo Mutis | Pendiente |
-| C-22 | Plan de pruebas de producto de TI | Integración y pruebas | Camilo Mutis | Pendiente |
-| C-23 | Informe de pruebas y calidad del producto de TI | Integración y pruebas | Camilo Mutis | Pendiente |
+| C-19 | Herramienta GitHub pública actualizada | Construcción | Juan Stevan Loza | Terminado |
+| C-20 | Enlace público de GitBook | Documentación | Camilo Mutis | Terminado |
+| C-21 | Matriz de pruebas unitarias | Pruebas unitarias | Camilo Mutis | Terminado |
+| C-22 | Plan de pruebas de producto de TI | Integración y pruebas | Camilo Mutis | Terminado |
+| C-23 | Informe de pruebas y calidad del producto de TI | Integración y pruebas | Camilo Mutis | Terminado |
 
 ## Monitoreo y control
 
 | ID | Tarea / entregable | Responsable | Estado |
 | --- | --- | --- | --- |
-| C-24 | Formatos, plantillas y métricas de monitoreo y control (TSP) | Camilo Mutis | En curso |
+| C-24 | Formatos, plantillas y métricas de monitoreo y control (TSP) | Camilo Mutis | Terminado |
 
 ## Cierre
 
 | ID | Tarea / entregable | Responsable | Estado |
 | --- | --- | --- | --- |
-| C-25 | Lecciones aprendidas | System Force | Pendiente |
-| C-26 | Acta de cierre del proyecto | System Force | Pendiente |
-| C-27 | Documentación completa del proyecto | Juan Fernando Sánchez | Pendiente |
+| C-25 | Lecciones aprendidas | System Force | Terminado |
+| C-26 | Acta de cierre del proyecto | System Force | Terminado |
+| C-27 | Documentación completa del proyecto | Juan Fernando Sánchez | Terminado |
 | C-28 | Manual de usuario | Juan Stevan Loza | Pendiente |
 | C-29 | Informe final del proyecto | Edwin Cabezas | Pendiente |
 | C-30 | Enlaces de herramientas de gestión de proyectos y GitHub | Edwin Cabezas | Pendiente |

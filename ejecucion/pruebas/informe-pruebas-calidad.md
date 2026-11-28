@@ -1,7 +1,7 @@
 # Informe de pruebas y calidad del producto
 
-{% hint style="warning" %}
-**Estado: Pendiente** · ID: **C-23** · Fecha límite: **domingo 29 nov 2026, 23:59** · Responsable: Camilo Mutis · Solo por Moodle, requiere Turnitin
+{% hint style="success" %}
+**Estado: Terminado** · ID: **C-23** · Plan de Control de Calidad **v1.1** e Informe de ejecución **v1.1** (26 nov 2026) · Responsable: Camilo Mutis
 {% endhint %}
 
 **Qué pide la actividad:** informe de ejecución de pruebas de software y plan de control de calidad, usando las plantillas adjuntas en Moodle.
@@ -30,3 +30,9 @@
 * [ ] Métricas del proceso TSP (yield, A/FR, densidad de defectos)
 * [ ] Evaluación según las características de ISO/IEC 25023
 * [ ] Plan de control de calidad y acciones de mejora
+
+## Estado al cierre (28/11/2026)
+
+* Ciclo 3 sobre v0.2.1 en producción: 23 de 32 casos exitosos y 12 de 17 defectos cerrados.
+* Abiertos: DEF-07 y DEF-08 (altos, del modelo y sus datos), DEF-12, DEF-16 y DEF-17.
+* El criterio de salida aún no se cumple; se cerrará con un ciclo 4 sobre la versión v1.0.0.

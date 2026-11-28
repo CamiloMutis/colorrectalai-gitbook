@@ -1,7 +1,7 @@
 # Matriz de pruebas unitarias
 
-{% hint style="warning" %}
-**Estado: Pendiente** · ID: **C-21** · Fecha límite: **domingo 22 nov 2026, 23:59** · Responsable: Camilo Mutis · Requiere Turnitin
+{% hint style="success" %}
+**Estado: Terminado** · ID: **C-21** · Entregado: **22 nov 2026** · Responsable: Camilo Mutis
 {% endhint %}
 
 **Qué pide la actividad:** cargar la matriz de pruebas unitarias en el formato adjunto por el docente en Moodle.
@@ -22,3 +22,7 @@ La cobertura de las pruebas automáticas sobre la API y la capa de IA se medirá
 ## Matriz
 
 *Se publicará cuando esté diligenciada.*
+
+## Estado al cierre (28/11/2026)
+
+Matriz CPU-001 a CPU-044 en la carpeta [`pruebas/`](https://github.com/colorrectalai/ColorrectalAI-proyect/tree/qa/pruebas). Hoy hay 438 pruebas automatizadas en el CI y una cobertura del 93 % en `api/` e `ia/`.

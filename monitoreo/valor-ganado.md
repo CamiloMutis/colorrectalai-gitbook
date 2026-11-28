@@ -1,5 +1,9 @@
 # Valor ganado (Process Dashboard)
 
+{% hint style="success" %}
+**Actualización del 28/11/2026:** valor ganado del **83,6 %** (25 de 30 tareas terminadas), valor planeado del 90,2 % y **SPI 0,93**, dentro del umbral de 0,90. Faltan C-26 y C-27 (se entregan el 29/11) y C-28 a C-30 (semana final). El CPI no se puede calcular porque las horas reales no se registraron en Process Dashboard.
+{% endhint %}
+
 Reporte de valor ganado generado en Process Dashboard el **25/10/2026**, al configurar el proyecto (Anexo A del entregable C-24).
 
 ## Resumen

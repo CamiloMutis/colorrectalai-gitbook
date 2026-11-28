@@ -34,8 +34,8 @@ Gestión de los interesados: gobernanza, roles, matriz RASCI y registro de inter
 | Rol TSP | Integrante | Responsabilidad |
 | --- | --- | --- |
 | Líder del equipo | Edwin Cabezas Cuero | Conduce el lanzamiento y la reunión semanal |
-| Gestor de planeación | Alejandro Guzmán Posada | Mantiene el plan, el valor planeado y el ganado |
-| Gestor de desarrollo | Juan Fernando Sánchez Hoyos | Vigila la estimación y revisión de las tareas técnicas |
+| Gestor de planeación | Juan Fernando Sánchez Hoyos | Mantiene el plan, el valor planeado y el ganado |
+| Gestor de desarrollo | Alejandro Guzmán Posada | Vigila la estimación y revisión de las tareas técnicas |
 | Gestor de calidad y proceso | Camilo Steban Mutis Arango | Coordina revisiones y calcula las métricas de calidad |
 | Gestor de soporte | Juan Stevan Loza Gutiérrez | Administra Process Dashboard, Trello y GitHub |
 
